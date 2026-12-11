@@ -4,9 +4,9 @@ A small but complete pharmacy stock application: track products and batches, dis
 stock with first-expiry-first-out (FEFO) rules, and surface low-stock and near-expiry
 alerts.
 
-> **Personal portfolio project.** This is a demo I built to practise and show my work in
-> ASP.NET Core and Angular. It is not client work, it is not connected to any real
-> pharmacy, and it contains no data from any employer or customer.
+> **Portfolio demo project.** A reference implementation built with AI assistance. It is not
+> client work and not government work, it is not connected to any real pharmacy, and it
+> contains no data from any employer or customer.
 
 ## Features
 
